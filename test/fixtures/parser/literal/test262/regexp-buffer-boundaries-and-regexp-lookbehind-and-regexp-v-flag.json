@@ -1,0 +1,184 @@
+{
+  "_test262FileNames": [
+    "test/built-ins/RegExp/buffer-boundaries/slash-lower-case-z-matches-end-of-buffer-v-mode.js",
+    "test/built-ins/RegExp/buffer-boundaries/slash-upper-case-a-matches-start-of-buffer-v-mode.js",
+    "test/built-ins/RegExp/buffer-boundaries/slash-upper-case-z-matches-lineterminatorsequence-end-of-buffer-v-mode.js"
+  ],
+  "options": {},
+  "patterns": {
+    "/(?<!\\A)x/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?<!\\A)x/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/(?<!\\z)$/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?<!\\z)$/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/(?<!\\z)/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?<!\\z)/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/(?<!x\\Z)y/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?<!x\\Z)y/v: Invalid escape",
+        "index": 7
+      }
+    },
+    "/(?<=\\A)x/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?<=\\A)x/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/(?<=\\A)x/vm": {
+      "error": {
+        "message": "Invalid regular expression: /(?<=\\A)x/vm: Invalid escape",
+        "index": 6
+      }
+    },
+    "/(?<=\\Ax)x/vy": {
+      "error": {
+        "message": "Invalid regular expression: /(?<=\\Ax)x/vy: Invalid escape",
+        "index": 6
+      }
+    },
+    "/(?<=\\Ay)x/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?<=\\Ay)x/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/(?<=x\\Z)/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?<=x\\Z)/v: Invalid escape",
+        "index": 7
+      }
+    },
+    "/(?<=x\\Z)[^]/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?<=x\\Z)[^]/v: Invalid escape",
+        "index": 7
+      }
+    },
+    "/(?<=x\\z)/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?<=x\\z)/v: Invalid escape",
+        "index": 7
+      }
+    },
+    "/(?=\\Ax)/v": {
+      "error": {
+        "message": "Invalid regular expression: /(?=\\Ax)/v: Invalid escape",
+        "index": 5
+      }
+    },
+    "/\\Ax/v": {
+      "error": {
+        "message": "Invalid regular expression: /\\Ax/v: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Ax/vg": {
+      "error": {
+        "message": "Invalid regular expression: /\\Ax/vg: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Ax/vm": {
+      "error": {
+        "message": "Invalid regular expression: /\\Ax/vm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Ax/vmg": {
+      "error": {
+        "message": "Invalid regular expression: /\\Ax/vmg: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Ax/vmy": {
+      "error": {
+        "message": "Invalid regular expression: /\\Ax/vmy: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Ax/vy": {
+      "error": {
+        "message": "Invalid regular expression: /\\Ax/vy: Invalid escape",
+        "index": 2
+      }
+    },
+    "/x(?!\\Z)/v": {
+      "error": {
+        "message": "Invalid regular expression: /x(?!\\Z)/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/x(?!\\z)/v": {
+      "error": {
+        "message": "Invalid regular expression: /x(?!\\z)/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/x(?=\\A)/v": {
+      "error": {
+        "message": "Invalid regular expression: /x(?=\\A)/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/x(?=\\Z)/v": {
+      "error": {
+        "message": "Invalid regular expression: /x(?=\\Z)/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/x(?=\\z)/v": {
+      "error": {
+        "message": "Invalid regular expression: /x(?=\\z)/v: Invalid escape",
+        "index": 6
+      }
+    },
+    "/x\\Z(?:\\r\\n|[\\n\\r\\u2028\\u2029])$/v": {
+      "error": {
+        "message": "Invalid regular expression: /x\\Z(?:\\r\\n|[\\n\\r\\u2028\\u2029])$/v: Invalid escape",
+        "index": 3
+      }
+    },
+    "/x\\Z/v": {
+      "error": {
+        "message": "Invalid regular expression: /x\\Z/v: Invalid escape",
+        "index": 3
+      }
+    },
+    "/x\\Z/vm": {
+      "error": {
+        "message": "Invalid regular expression: /x\\Z/vm: Invalid escape",
+        "index": 3
+      }
+    },
+    "/x\\r\\Z\\n/v": {
+      "error": {
+        "message": "Invalid regular expression: /x\\r\\Z\\n/v: Invalid escape",
+        "index": 5
+      }
+    },
+    "/x\\z/v": {
+      "error": {
+        "message": "Invalid regular expression: /x\\z/v: Invalid escape",
+        "index": 3
+      }
+    },
+    "/x\\z/vm": {
+      "error": {
+        "message": "Invalid regular expression: /x\\z/vm: Invalid escape",
+        "index": 3
+      }
+    }
+  }
+}

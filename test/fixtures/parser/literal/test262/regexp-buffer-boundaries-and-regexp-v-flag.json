@@ -1,0 +1,134 @@
+{
+  "_test262FileNames": [
+    "test/built-ins/RegExp/buffer-boundaries/syntax/v-mode.js"
+  ],
+  "options": {},
+  "patterns": {
+    "/\\A/v": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/v: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/vm": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/vm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/vmi": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/vmi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/vs": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/vs: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/vsi": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/vsi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/vsm": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/vsm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/vsmi": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/vsmi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/v": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/v: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/vm": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/vm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/vmi": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/vmi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/vs": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/vs: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/vsi": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/vsi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/vsm": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/vsm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/vsmi": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/vsmi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/v": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/v: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/vm": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/vm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/vmi": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/vmi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/vs": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/vs: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/vsi": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/vsi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/vsm": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/vsm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/vsmi": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/vsmi: Invalid escape",
+        "index": 2
+      }
+    }
+  }
+}
