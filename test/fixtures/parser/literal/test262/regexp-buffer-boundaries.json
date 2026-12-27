@@ -1,0 +1,607 @@
+{
+  "_test262FileNames": [
+    "test/annexB/built-ins/RegExp/buffer-boundaries/not-supported-outside-unicode-modes.js",
+    "test/built-ins/RegExp/buffer-boundaries/syntax/u-mode.js"
+  ],
+  "options": {},
+  "patterns": {
+    "/\\A/u": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/u: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/ui": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/ui: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/um": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/um: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/umi": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/umi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/us": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/us: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/usi": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/usi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/usm": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/usm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\A/usmi": {
+      "error": {
+        "message": "Invalid regular expression: /\\A/usmi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Ax/": {
+      "ast": {
+        "type": "RegExpLiteral",
+        "parent": null,
+        "start": 0,
+        "end": 5,
+        "raw": "/\\Ax/",
+        "pattern": {
+          "type": "Pattern",
+          "parent": "♻️..",
+          "start": 1,
+          "end": 4,
+          "raw": "\\Ax",
+          "alternatives": [
+            {
+              "type": "Alternative",
+              "parent": "♻️../..",
+              "start": 1,
+              "end": 4,
+              "raw": "\\Ax",
+              "elements": [
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 1,
+                  "end": 3,
+                  "raw": "\\A",
+                  "value": 65
+                },
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 3,
+                  "end": 4,
+                  "raw": "x",
+                  "value": 120
+                }
+              ]
+            }
+          ]
+        },
+        "flags": {
+          "type": "Flags",
+          "parent": "♻️..",
+          "start": 5,
+          "end": 5,
+          "raw": "",
+          "global": false,
+          "ignoreCase": false,
+          "multiline": false,
+          "unicode": false,
+          "sticky": false,
+          "dotAll": false,
+          "hasIndices": false,
+          "unicodeSets": false
+        }
+      }
+    },
+    "/\\Z/u": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/u: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/ui": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/ui: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/um": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/um: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/umi": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/umi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/us": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/us: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/usi": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/usi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/usm": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/usm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\Z/usmi": {
+      "error": {
+        "message": "Invalid regular expression: /\\Z/usmi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/u": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/u: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/ui": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/ui: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/um": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/um: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/umi": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/umi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/us": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/us: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/usi": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/usi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/usm": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/usm: Invalid escape",
+        "index": 2
+      }
+    },
+    "/\\z/usmi": {
+      "error": {
+        "message": "Invalid regular expression: /\\z/usmi: Invalid escape",
+        "index": 2
+      }
+    },
+    "/^\\A$/": {
+      "ast": {
+        "type": "RegExpLiteral",
+        "parent": null,
+        "start": 0,
+        "end": 6,
+        "raw": "/^\\A$/",
+        "pattern": {
+          "type": "Pattern",
+          "parent": "♻️..",
+          "start": 1,
+          "end": 5,
+          "raw": "^\\A$",
+          "alternatives": [
+            {
+              "type": "Alternative",
+              "parent": "♻️../..",
+              "start": 1,
+              "end": 5,
+              "raw": "^\\A$",
+              "elements": [
+                {
+                  "type": "Assertion",
+                  "parent": "♻️../..",
+                  "start": 1,
+                  "end": 2,
+                  "raw": "^",
+                  "kind": "start"
+                },
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 2,
+                  "end": 4,
+                  "raw": "\\A",
+                  "value": 65
+                },
+                {
+                  "type": "Assertion",
+                  "parent": "♻️../..",
+                  "start": 4,
+                  "end": 5,
+                  "raw": "$",
+                  "kind": "end"
+                }
+              ]
+            }
+          ]
+        },
+        "flags": {
+          "type": "Flags",
+          "parent": "♻️..",
+          "start": 6,
+          "end": 6,
+          "raw": "",
+          "global": false,
+          "ignoreCase": false,
+          "multiline": false,
+          "unicode": false,
+          "sticky": false,
+          "dotAll": false,
+          "hasIndices": false,
+          "unicodeSets": false
+        }
+      }
+    },
+    "/^\\Z$/": {
+      "ast": {
+        "type": "RegExpLiteral",
+        "parent": null,
+        "start": 0,
+        "end": 6,
+        "raw": "/^\\Z$/",
+        "pattern": {
+          "type": "Pattern",
+          "parent": "♻️..",
+          "start": 1,
+          "end": 5,
+          "raw": "^\\Z$",
+          "alternatives": [
+            {
+              "type": "Alternative",
+              "parent": "♻️../..",
+              "start": 1,
+              "end": 5,
+              "raw": "^\\Z$",
+              "elements": [
+                {
+                  "type": "Assertion",
+                  "parent": "♻️../..",
+                  "start": 1,
+                  "end": 2,
+                  "raw": "^",
+                  "kind": "start"
+                },
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 2,
+                  "end": 4,
+                  "raw": "\\Z",
+                  "value": 90
+                },
+                {
+                  "type": "Assertion",
+                  "parent": "♻️../..",
+                  "start": 4,
+                  "end": 5,
+                  "raw": "$",
+                  "kind": "end"
+                }
+              ]
+            }
+          ]
+        },
+        "flags": {
+          "type": "Flags",
+          "parent": "♻️..",
+          "start": 6,
+          "end": 6,
+          "raw": "",
+          "global": false,
+          "ignoreCase": false,
+          "multiline": false,
+          "unicode": false,
+          "sticky": false,
+          "dotAll": false,
+          "hasIndices": false,
+          "unicodeSets": false
+        }
+      }
+    },
+    "/^\\z$/": {
+      "ast": {
+        "type": "RegExpLiteral",
+        "parent": null,
+        "start": 0,
+        "end": 6,
+        "raw": "/^\\z$/",
+        "pattern": {
+          "type": "Pattern",
+          "parent": "♻️..",
+          "start": 1,
+          "end": 5,
+          "raw": "^\\z$",
+          "alternatives": [
+            {
+              "type": "Alternative",
+              "parent": "♻️../..",
+              "start": 1,
+              "end": 5,
+              "raw": "^\\z$",
+              "elements": [
+                {
+                  "type": "Assertion",
+                  "parent": "♻️../..",
+                  "start": 1,
+                  "end": 2,
+                  "raw": "^",
+                  "kind": "start"
+                },
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 2,
+                  "end": 4,
+                  "raw": "\\z",
+                  "value": 122
+                },
+                {
+                  "type": "Assertion",
+                  "parent": "♻️../..",
+                  "start": 4,
+                  "end": 5,
+                  "raw": "$",
+                  "kind": "end"
+                }
+              ]
+            }
+          ]
+        },
+        "flags": {
+          "type": "Flags",
+          "parent": "♻️..",
+          "start": 6,
+          "end": 6,
+          "raw": "",
+          "global": false,
+          "ignoreCase": false,
+          "multiline": false,
+          "unicode": false,
+          "sticky": false,
+          "dotAll": false,
+          "hasIndices": false,
+          "unicodeSets": false
+        }
+      }
+    },
+    "/^x\\Z$/": {
+      "ast": {
+        "type": "RegExpLiteral",
+        "parent": null,
+        "start": 0,
+        "end": 7,
+        "raw": "/^x\\Z$/",
+        "pattern": {
+          "type": "Pattern",
+          "parent": "♻️..",
+          "start": 1,
+          "end": 6,
+          "raw": "^x\\Z$",
+          "alternatives": [
+            {
+              "type": "Alternative",
+              "parent": "♻️../..",
+              "start": 1,
+              "end": 6,
+              "raw": "^x\\Z$",
+              "elements": [
+                {
+                  "type": "Assertion",
+                  "parent": "♻️../..",
+                  "start": 1,
+                  "end": 2,
+                  "raw": "^",
+                  "kind": "start"
+                },
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 2,
+                  "end": 3,
+                  "raw": "x",
+                  "value": 120
+                },
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 3,
+                  "end": 5,
+                  "raw": "\\Z",
+                  "value": 90
+                },
+                {
+                  "type": "Assertion",
+                  "parent": "♻️../..",
+                  "start": 5,
+                  "end": 6,
+                  "raw": "$",
+                  "kind": "end"
+                }
+              ]
+            }
+          ]
+        },
+        "flags": {
+          "type": "Flags",
+          "parent": "♻️..",
+          "start": 7,
+          "end": 7,
+          "raw": "",
+          "global": false,
+          "ignoreCase": false,
+          "multiline": false,
+          "unicode": false,
+          "sticky": false,
+          "dotAll": false,
+          "hasIndices": false,
+          "unicodeSets": false
+        }
+      }
+    },
+    "/^x\\Z/": {
+      "ast": {
+        "type": "RegExpLiteral",
+        "parent": null,
+        "start": 0,
+        "end": 6,
+        "raw": "/^x\\Z/",
+        "pattern": {
+          "type": "Pattern",
+          "parent": "♻️..",
+          "start": 1,
+          "end": 5,
+          "raw": "^x\\Z",
+          "alternatives": [
+            {
+              "type": "Alternative",
+              "parent": "♻️../..",
+              "start": 1,
+              "end": 5,
+              "raw": "^x\\Z",
+              "elements": [
+                {
+                  "type": "Assertion",
+                  "parent": "♻️../..",
+                  "start": 1,
+                  "end": 2,
+                  "raw": "^",
+                  "kind": "start"
+                },
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 2,
+                  "end": 3,
+                  "raw": "x",
+                  "value": 120
+                },
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 3,
+                  "end": 5,
+                  "raw": "\\Z",
+                  "value": 90
+                }
+              ]
+            }
+          ]
+        },
+        "flags": {
+          "type": "Flags",
+          "parent": "♻️..",
+          "start": 6,
+          "end": 6,
+          "raw": "",
+          "global": false,
+          "ignoreCase": false,
+          "multiline": false,
+          "unicode": false,
+          "sticky": false,
+          "dotAll": false,
+          "hasIndices": false,
+          "unicodeSets": false
+        }
+      }
+    },
+    "/x\\z/": {
+      "ast": {
+        "type": "RegExpLiteral",
+        "parent": null,
+        "start": 0,
+        "end": 5,
+        "raw": "/x\\z/",
+        "pattern": {
+          "type": "Pattern",
+          "parent": "♻️..",
+          "start": 1,
+          "end": 4,
+          "raw": "x\\z",
+          "alternatives": [
+            {
+              "type": "Alternative",
+              "parent": "♻️../..",
+              "start": 1,
+              "end": 4,
+              "raw": "x\\z",
+              "elements": [
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 1,
+                  "end": 2,
+                  "raw": "x",
+                  "value": 120
+                },
+                {
+                  "type": "Character",
+                  "parent": "♻️../..",
+                  "start": 2,
+                  "end": 4,
+                  "raw": "\\z",
+                  "value": 122
+                }
+              ]
+            }
+          ]
+        },
+        "flags": {
+          "type": "Flags",
+          "parent": "♻️..",
+          "start": 5,
+          "end": 5,
+          "raw": "",
+          "global": false,
+          "ignoreCase": false,
+          "multiline": false,
+          "unicode": false,
+          "sticky": false,
+          "dotAll": false,
+          "hasIndices": false,
+          "unicodeSets": false
+        }
+      }
+    }
+  }
+}
